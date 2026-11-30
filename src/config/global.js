@@ -292,7 +292,7 @@ export default {
     },
     {
       referencia:
-        'Presidencia de la República de Colombia. (2015). Decreto 1074 de 2015. Decreto Único Reglamentario del Sector Comercio, Industria y Turismo. Diario Oficial No. 49.523.',
+        'Presidencia de la República de Colombia. (2015, 26 de mayo). Decreto 1074 de 2015: Por medio del cual se expide el Decreto Único Reglamentario del Sector Comercio, Industria y Turismo. Diario Oficial No. 49.523.',
     },
     {
       referencia:
